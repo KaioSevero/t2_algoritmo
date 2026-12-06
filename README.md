@@ -131,9 +131,9 @@ Os livros e os empréstimos ficam em memória como **listas de dicionários**. C
 
 O desenvolvimento foi feito em conjunto pelo grupo. Os commits foram enviados pela conta de um integrante, mas cada membro ficou responsável por uma parte do sistema:
 
-| Integrante | Parte da apresentação | Funções no código |
+| Integrante | Parte do trabalho | Funções no código |
 |---|---|---|
-| Antonio da Silva dos Reis | Apresentação geral do projeto e persistência em arquivos (JSON) | `carregar`, `salvar` |
+| Antonio da Silva dos Reis | Salvamento e carregamento dos arquivos (JSON) | `carregar`, `salvar` |
 | Luiz Henrique Alves Benedito | Validações e tratamento de erros | `ler_texto`, `ler_inteiro`, `try`/`except` do `main` |
 | Kaio Eduardo Camargo Severo | Cadastro, listagem, consulta, alteração e exclusão de livros | `cadastrar`, `listar`, `consultar`, `alterar`, `excluir`, `buscar`, `mostrar_livro` |
 | Isaac Camargo Severo | Empréstimos, devoluções e menu principal | `emprestar`, `devolver`, `listar_emprestimos`, `buscar_emprestimo`, `esta_atrasado`, `main` |
